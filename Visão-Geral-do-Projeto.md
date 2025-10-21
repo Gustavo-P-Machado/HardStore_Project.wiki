@@ -8,4 +8,4 @@ O HardStore é um aplicativo de e-commerce móvel que permite aos usuários visu
 * Integrar com uma API externa para buscar dados de produtos e autenticação.
 * Utilizar React Native e Expo para desenvolvimento multiplataforma (iOS, Android, Web).
 
-[Voltar para a Página Inicial](Home.md)
+[Voltar para a Página Inicial](./Home)
