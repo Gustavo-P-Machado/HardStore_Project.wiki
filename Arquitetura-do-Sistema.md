@@ -37,4 +37,4 @@ A navegação é gerenciada pelo `react-navigation`. O fluxo principal é:
 
 A navegação é configurada no arquivo `App.js` usando `createStackNavigator`.
 
-[Voltar para a Página Inicial](Home.md)
+[Voltar para a Página Inicial](./Home)
